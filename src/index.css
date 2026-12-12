@@ -1,0 +1,78 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Montserrat:wght@400;500;600&display=swap");
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    font-family: "Manrope", sans-serif;
+    background: #111111;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-width: 320px;
+    background: #111111;
+    color: #ffffff;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    transition: border-color 180ms ease, color 180ms ease, background-color 180ms ease, opacity 180ms ease;
+  }
+
+  ::selection {
+    background: #c9a45c;
+    color: #0b0b0b;
+  }
+}
+
+@layer components {
+  .section-shell {
+    @apply mx-auto max-w-7xl px-5 py-20 lg:px-8 lg:py-28;
+  }
+
+  .section-heading {
+    @apply flex items-end justify-between gap-8;
+  }
+
+  .section-title {
+    @apply mt-4 max-w-2xl text-3xl font-light leading-tight text-white md:text-5xl;
+  }
+
+  .eyebrow {
+    @apply text-[10px] font-semibold uppercase tracking-[0.26em] text-[#c9a45c];
+  }
+
+  .social-icon {
+    @apply grid size-10 place-items-center border border-white/10 text-zinc-400 hover:border-[#c9a45c] hover:text-[#c9a45c];
+  }
+
+  .filter-control {
+    @apply h-12 w-full border border-white/15 bg-[#1c1c1c] px-4 text-sm text-zinc-200 outline-none placeholder:text-zinc-600 focus:border-[#c9a45c];
+  }
+
+  .form-label {
+    @apply text-xs uppercase tracking-[0.14em] text-zinc-400;
+  }
+
+  .form-control {
+    @apply mt-2 w-full border border-white/15 bg-[#1c1c1c] px-4 py-3 text-sm normal-case tracking-normal text-white outline-none placeholder:text-zinc-600 focus:border-[#c9a45c];
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
