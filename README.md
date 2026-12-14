@@ -51,9 +51,7 @@ pnpm build
 A seção “Consulte o valor de referência FIPE”, disponível na página de estoque, faz chamadas HTTP reais com `fetch` para a API v2 documentada em [fipe.api.br](https://fipe.api.br/docs/comece-aqui). Cada página de veículo também permite buscar uma referência compatível por marca, modelo e ano. O catálogo da Titans é demonstrativo e o preço de venda permanece separado do valor público de referência FIPE.
 
 ## Publicação
-
-- GitHub: `adicione-o-link-do-repositorio`
-- Deploy: `adicione-o-link-do-deploy`
+- Deploy: https://titan-motors-gamma.vercel.app/
 
 O arquivo `vercel.json` inclui o rewrite necessário para que o acesso direto às rotas internas da SPA não resulte em erro 404 na Vercel.
 
