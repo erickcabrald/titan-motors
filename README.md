@@ -6,12 +6,6 @@ Plataforma automotiva premium desenvolvida em React para apresentar um estoque d
 
 O projeto simula a experiência digital de uma revendedora premium, com identidade visual própria, navegação responsiva e funcionalidades reais. Foi criado como trabalho acadêmico de Desenvolvimento Web e está preparado para publicação.
 
-## Prints
-
-> Adicione aqui os prints finais após a publicação:
->
-> - `docs/desktop.png` — versão Desktop (1440 px)
-> - `docs/mobile.png` — versão Mobile (375 px)
 
 ## Tecnologias
 
